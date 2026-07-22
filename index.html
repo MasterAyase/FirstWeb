@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="杨继龙｜企业产品、商业化增长与用户策略">
+  <title>杨继龙｜Product & Growth</title>
+  <style>
+    :root{--paper:#f2f0e8;--ink:#171814;--muted:#696b62;--acid:#c8ff2e;--line:rgba(23,24,20,.22);--pad:clamp(22px,4vw,64px);--sans:"Noto Sans CJK SC","Source Han Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;--latin:"Helvetica Neue",Helvetica,Arial,sans-serif;--mono:"IBM Plex Mono","SFMono-Regular",Consolas,"Liberation Mono",var(--mono)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-weight:400;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;cursor:default}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;z-index:9;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.12'/%3E%3C/svg%3E")}
+    a{color:inherit;text-decoration:none}.shell{width:min(1600px,100%);margin:auto;padding:0 var(--pad)}
+    .topbar{height:74px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;border-bottom:1px solid var(--line);font-family:var(--latin);font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+    .topbar .mark{font-weight:800}.topbar nav{display:flex;gap:24px}.topbar nav a{position:relative}.topbar nav a:after{content:"";position:absolute;left:0;right:100%;bottom:-6px;height:2px;background:var(--ink);transition:.25s}.topbar nav a:hover:after{right:0}.status{text-align:right}.status i{display:inline-block;width:7px;height:7px;background:var(--acid);border:1px solid var(--ink);border-radius:50%;margin-right:7px}
+    .hero{min-height:calc(100vh - 74px);display:grid;grid-template-columns:8fr 4fr;grid-template-rows:1fr auto;padding:7vh 0 5vh;gap:28px;border-bottom:1px solid var(--line)}
+    .eyebrow{font:700 11px/1 var(--mono);letter-spacing:.15em;text-transform:uppercase}.eyebrow:before{content:"";display:inline-block;width:28px;height:9px;background:var(--acid);border:1px solid var(--ink);margin-right:9px;vertical-align:-1px}
+    h1{margin:4vh 0 0;font-size:clamp(76px,15vw,230px);line-height:.84;letter-spacing:-.075em;font-weight:900}.name-en{display:block;margin-top:28px;padding-left:1vw;font-family:var(--latin);font-size:clamp(12px,1.2vw,18px);letter-spacing:.42em;font-weight:600}
+    .hero-side{align-self:end;border-left:1px solid var(--line);padding-left:26px}.hero-side .index{font:12px var(--mono);margin-bottom:23vh}.hero-side h2{font-size:clamp(24px,3vw,47px);line-height:1.06;letter-spacing:-.045em;margin:0}.hero-side p{max-width:360px;color:var(--muted);font-size:13px;line-height:1.8;margin:24px 0 0}
+    .scroll{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;font:11px var(--mono);letter-spacing:.1em}.scroll-line{height:1px;background:var(--ink);width:25%;transform-origin:left;animation:line 2.3s ease-in-out infinite}
+    @keyframes line{0%,100%{transform:scaleX(.35)}50%{transform:scaleX(1)}}
+    .section{display:grid;grid-template-columns:3fr 9fr;gap:clamp(24px,6vw,110px);padding:clamp(85px,11vw,170px) 0;border-bottom:1px solid var(--line)}
+    .section-label{font:700 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;position:sticky;top:30px;align-self:start}.section-label b{display:block;font-family:var(--latin);font-size:34px;letter-spacing:-.03em;margin-bottom:18px}.statement{font-size:clamp(39px,6.4vw,98px);font-weight:650;line-height:1.08;letter-spacing:-.045em;margin:0;max-width:1100px}.statement em{font-style:normal;background:linear-gradient(transparent 65%,var(--acid) 0)}
+    .small-note{margin:52px 0 0 auto;max-width:540px;color:var(--muted);font-size:15px;line-height:1.9}
+    .focus-grid{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid var(--ink)}
+    .focus-item{min-height:210px;padding:24px 18px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between;transition:.25s}.focus-item:nth-child(odd){border-right:1px solid var(--line)}.focus-item:hover{background:var(--acid);padding-left:28px}.focus-item span{font:11px var(--mono)}.focus-item strong{font-size:clamp(25px,3vw,44px);letter-spacing:-.04em}
+    .work-list{border-top:1px solid var(--ink)}.work{display:grid;grid-template-columns:80px 1fr auto;gap:24px;align-items:center;padding:36px 0;border-bottom:1px solid var(--line)}.work .no{font:12px var(--mono)}.work h3{font-size:clamp(25px,3.2vw,51px);letter-spacing:-.045em;margin:0}.work p{max-width:350px;margin:9px 0 0;color:var(--muted);line-height:1.7;font-size:13px}.work .tag{font:11px var(--mono);border:1px solid var(--ink);padding:7px 9px;white-space:nowrap}.work:hover h3{text-decoration:underline;text-decoration-thickness:4px;text-decoration-color:var(--acid);text-underline-offset:6px}
+    .principles{counter-reset:p;border-top:1px solid var(--ink)}.principle{counter-increment:p;display:grid;grid-template-columns:80px 1fr;gap:20px;padding:28px 0;border-bottom:1px solid var(--line);align-items:start}.principle:before{content:"0" counter(p);font:12px var(--mono)}.principle strong{font-size:clamp(27px,4vw,62px);letter-spacing:-.05em}.principle p{max-width:560px;color:var(--muted);line-height:1.75}
+    .contact{min-height:85vh;padding:10vh 0 5vh;display:flex;flex-direction:column;justify-content:space-between}.contact-top{display:grid;grid-template-columns:3fr 9fr;gap:6vw}.contact h2{font-size:clamp(64px,12vw,185px);line-height:.8;letter-spacing:-.085em;margin:0}.contact h2 span{display:block;color:var(--paper);-webkit-text-stroke:1.5px var(--ink)}.contact-link{margin-top:70px;display:inline-flex;align-items:center;gap:18px;font:700 clamp(18px,2vw,30px) var(--mono);border-bottom:2px solid var(--ink);padding-bottom:10px}.contact-link i{width:16px;height:16px;background:var(--acid);border:1px solid var(--ink);transform:rotate(45deg)}footer{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:20px;font:11px var(--mono);color:var(--muted)}
+    .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}.reveal.on{opacity:1;transform:none}
+    @media(max-width:760px){.topbar{grid-template-columns:1fr auto}.topbar nav{display:none}.status{display:block}.hero{grid-template-columns:1fr;grid-template-rows:auto auto auto;padding-top:8vh}.hero-side{border-left:0;border-top:1px solid var(--line);padding:24px 0 0}.hero-side .index{margin-bottom:12vh}.section,.contact-top{grid-template-columns:1fr}.section-label{position:static}.focus-grid{grid-template-columns:1fr}.focus-item:nth-child(odd){border-right:0}.work{grid-template-columns:42px 1fr}.work .tag{grid-column:2}.principle{grid-template-columns:42px 1fr}.contact{min-height:70vh}footer{gap:20px;flex-direction:column}h1{font-size:25vw}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none}.scroll-line{animation:none}}
+  </style>
+</head>
+<body>
+<header class="shell topbar">
+  <a class="mark" href="#top">YJL® / 26</a>
+  <nav><a href="#about">About</a><a href="#focus">Focus</a><a href="#work">Work</a><a href="#contact">Contact</a></nav>
+  <div class="status"><i></i>Product / Growth</div>
+</header>
+<main id="top" class="shell">
+  <section class="hero">
+    <div>
+      <div class="eyebrow">Enterprise Product Manager</div>
+      <h1>杨继龙<span class="name-en">YANG JILONG</span></h1>
+    </div>
+    <div class="hero-side">
+      <div class="index">INDEX / 001</div>
+      <h2>企业产品<br>商业增长<br>用户策略</h2>
+      <p>在业务、用户与产品机制之间寻找有效连接。关注企业经营场景，也关心每个复杂流程能否被清楚理解。</p>
+    </div>
+    <div class="scroll"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>SHANGHAI · CN</span></div>
+  </section>
+
+  <section id="about" class="section reveal">
+    <div class="section-label"><b>01</b>About / 关于</div>
+    <div><p class="statement">把复杂业务拆成<em>清晰问题</em>，用数据与产品机制推动增长。</p><p class="small-note">我是一名企业产品经理，工作横跨企业号权益、内容商业化和用户增长。比起堆叠功能，我更愿意追问：问题真正发生在哪里，什么机制能让用户自然地完成下一步。</p></div>
+  </section>
+
+  <section id="focus" class="section reveal">
+    <div class="section-label"><b>02</b>Focus / 关注方向</div>
+    <div class="focus-grid">
+      <div class="focus-item"><span>01 / ENTERPRISE</span><strong>企业产品</strong></div>
+      <div class="focus-item"><span>02 / GROWTH</span><strong>商业化增长</strong></div>
+      <div class="focus-item"><span>03 / STRATEGY</span><strong>用户策略</strong></div>
+      <div class="focus-item"><span>04 / EXPERIENCE</span><strong>体验设计</strong></div>
+    </div>
+  </section>
+
+  <section id="work" class="section reveal">
+    <div class="section-label"><b>03</b>Selected Work / 代表方向</div>
+    <div class="work-list">
+      <article class="work"><span class="no">01</span><div><h3>蓝 V 自助点亮与权益链路</h3><p>围绕认证、充值、点亮和续期，重构企业客户的自助开通体验。</p></div><span class="tag">PRODUCT SYSTEM</span></article>
+      <article class="work"><span class="no">02</span><div><h3>百+现金券人群与发券策略</h3><p>从用户分层、内容资产与经营活跃度出发，寻找更有效的激励机制。</p></div><span class="tag">GROWTH STRATEGY</span></article>
+      <article class="work"><span class="no">03</span><div><h3>内容平台竞品激励研究</h3><p>拆解不同内容生态中的券、流量与触达逻辑，沉淀可落地的产品判断。</p></div><span class="tag">MARKET RESEARCH</span></article>
+    </div>
+  </section>
+
+  <section class="section reveal">
+    <div class="section-label"><b>04</b>Principles / 工作原则</div>
+    <div class="principles">
+      <div class="principle"><strong>先定义问题</strong><p>不急着写方案。先确认真正的阻力、角色与边界，让团队对同一个问题达成共识。</p></div>
+      <div class="principle"><strong>用数据校准直觉</strong><p>直觉负责提出方向，数据负责揭示偏差。让判断既有人味，也经得起验证。</p></div>
+      <div class="principle"><strong>让复杂流程易于理解</strong><p>好的产品不是隐藏复杂，而是把复杂组织成用户可以自然理解和行动的路径。</p></div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact reveal">
+    <div class="contact-top"><div class="section-label"><b>05</b>Contact / 联系</div><div><h2>LET'S<br><span>TALK.</span></h2><a class="contact-link" href="javascript:void(0)" aria-label="百度内部联系标识"><i></i>yangjilong_sh</a></div></div>
+    <footer><span>杨继龙 · PRODUCT & GROWTH</span><span>BAIDU INTERNAL CONTACT</span><span>© 2026</span></footer>
+  </section>
+</main>
+<script>
+  const observer=new IntersectionObserver(entries=>entries.forEach(entry=>entry.isIntersecting&&entry.target.classList.add('on')),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
